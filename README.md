@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/25ThreeNumberSorting` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppThreeNumberSorting`](https://github.com/YuZhangWang/CppThreeNumberSorting) |
-| 配套博客 | [Three Number Sorting](https://yuzhang.wang/project-cpp-three-number-sorting/) |
+| 配套博客 | [Three Number Sorting](https://yuzhang.wang/249-cpp-three-number-sorting/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Sort(int& A, int& B, int& C)
 
 ## 相关文章
 
-- 博客文章：[Three Number Sorting](https://yuzhang.wang/project-cpp-three-number-sorting/)
+- 博客文章：[Three Number Sorting](https://yuzhang.wang/249-cpp-three-number-sorting/)
 - GitHub 仓库：[CppThreeNumberSorting](https://github.com/YuZhangWang/CppThreeNumberSorting)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
